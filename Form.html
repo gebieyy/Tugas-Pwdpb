@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Registrasi</title>
+</head>
+<body>
+    <h1>Bentuk bentuk Form</h1>
+
+<form>
+    <table>
+        <tr>
+            <td>Nama Depan </td>
+             <td>:</td>
+            <td><input type="text" name="fname"></td>
+        </tr>
+        <tr>
+            <td>Nama Belakang </td>
+             <td>:</td>
+            <td><input type="text" name="lname"></td>
+        </tr>
+        <tr>
+            <td>Password </td>
+             <td>:</td>
+            <td><input type="password" name="pwd"></td>
+        </tr>
+        <tr>
+            <td>Email</td>
+             <td>:</td>
+            <td><input type="email" name="email" placeholder="Your email..."></td>
+        </tr>
+        <tr>
+            <td>Jenis Kelamin </td>
+             <td>:</td>
+            <td>
+                <input type="radio" name="gender" value="Laki-Laki" id="laki">
+                <label for="laki">Laki-Laki</label><br>
+                <input type="radio" name="gender" value="Perempuan" id="perempuan">
+                <label for="perempuan">Perempuan</label>
+            </td>
+        </tr>
+        <tr>
+            <td>Agama </td>
+             <td>:</td>
+            <td>
+                <select name="agama">
+                    <option value="islam">Islam</option>
+                    <option value="kristen">Kristen</option>
+                    <option value="hindu">Hindu</option>
+                    <option value="budha">Budha</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td>Daftar Hobi</td>
+             <td>:</td>
+            <td>
+                <input type="checkbox" name="hobi" value="Melukis" id="melukis">
+                <label for="melukis">Melukis</label><br>
+                <input type="checkbox" name="hobi" value="Membaca" id="membaca">
+                <label for="membaca">Membaca</label><br>
+                <input type="checkbox" name="hobi" value="Main Musik" id="main">
+                <label for="main">Main Musik</label>
+            </td>
+        </tr>
+        <tr>
+            <td>Biografi</td>
+             <td>:</td>
+            <td><textarea name="biografi" rows="4" cols="30"></textarea></td>
+        </tr>
+    </table>
+</form>
+
+</body>
+</html>
